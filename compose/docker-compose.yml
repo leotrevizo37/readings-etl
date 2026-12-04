@@ -141,7 +141,7 @@ services:
     restart: "no"
 
   dagster-postgres:
-    image: postgres:18
+    image: postgres:19
     container_name: data-dagster-postgres
     env_file:
       - .env
